@@ -1,6 +1,6 @@
 # Bluetooth Takip
 
-POCO X8 Pro Max (Android / HyperOS) için Bluetooth cihazlarının son bağlanma/kopma zamanlarını ve konumlarını takip eden Android uygulaması.
+Android için Bluetooth cihazlarının son bağlanma/kopma zamanlarını ve konumlarını takip eden Android uygulaması.
 
 ## APK Oluşturma (GitHub Actions)
 1. Bu depodaki tüm dosyaları GitHub'a yükleyin.
