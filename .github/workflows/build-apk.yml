@@ -19,12 +19,11 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Android SDK kur
-        uses: android-actions/setup-android@v3
-
-      - name: Android platform ve build-tools yukle
+      - name: Android SDK lisans ve paketleri
         run: |
-          sdkmanager "platforms;android-35" "build-tools;35.0.0"
+          SDK_MANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDK_MANAGER" --licenses > /dev/null || true
+          "$SDK_MANAGER" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Gradle 8.11.1 kur
         uses: gradle/actions/setup-gradle@v4
